@@ -19,6 +19,8 @@ def test_registry_has_each_supported_scientific_workflow() -> None:
         "savelsbos-local",
         "cross-landscape",
         "dutch-multiforest",
+        "dutch-temporal-transfer",
+        "dutch-composition-transfer",
         "reference-assisted",
         "reference-uncertainty",
     ]

@@ -1,0 +1,89 @@
+{
+  "completed_at_utc": "2026-10-24T13:26:25.587582+00:00",
+  "elapsed_seconds": 17.111668999998074,
+  "status": "exploratory_post_hoc",
+  "configuration": {
+    "analysis": {
+      "status": "exploratory_post_hoc",
+      "seed": 20261007,
+      "permutations": 9999,
+      "bootstrap_replicates": 2000,
+      "primary_support": "forest_boundary",
+      "sensitivity_support": "reconstructed_units",
+      "expected_sites": 20,
+      "expected_outcomes": 6,
+      "maximum_runtime_seconds": 600,
+      "maximum_raster_block_side": 1024
+    },
+    "inputs": {
+      "sites": "results/tables/dutch_forest_sites.csv",
+      "transfer": "results/tables/dutch_pairwise_transfer.csv",
+      "boundaries": "data/external/ahn4_selection/Nature2000_NL_RDnew.shp",
+      "boundary_name_field": "SITENAME",
+      "genus_tiles": "data/external/forestpaths_tree_genus/tiles",
+      "reconstructed_units": "data/processed/dutch_eligible_units_map.parquet"
+    },
+    "outputs": {
+      "directory": "output/composition_transfer"
+    },
+    "genus_classes": {
+      "0": "Larix",
+      "1": "Picea",
+      "2": "Pinus",
+      "3": "Fagus",
+      "4": "Quercus",
+      "5": "Other needleleaf",
+      "6": "Other broadleaf"
+    },
+    "outcomes": {
+      "ahn4_p95_height_m": "P95 height",
+      "ahn4_height_sd_m": "Height SD",
+      "ahn4_height_cv": "Height CV",
+      "ahn4_entropy": "Return entropy",
+      "ahn4_pulse_penetration": "Pulse penetration",
+      "ahn4_sigma_z": "Sigma-z"
+    }
+  },
+  "software": {
+    "python": "3.12.13 | packaged by conda-forge | (main, Mar  5 2026, 17:06:14) [Clang 19.1.7 ]",
+    "numpy": "2.5.1",
+    "scipy": "1.18.0",
+    "pandas": "3.0.3",
+    "rasterio": "1.5.0"
+  },
+  "input_sha256": {
+    "data/external/ahn4_selection/Nature2000_NL_RDnew.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "data/external/ahn4_selection/Nature2000_NL_RDnew.dbf": "94fe7639cff564e96651fa5e6493bd9696b52b5fb1aa1cd3fdfe081dfb867caf",
+    "data/external/ahn4_selection/Nature2000_NL_RDnew.prj": "b9515dfdb5a4827fb262b1c4f848e2e777bf1b36e85c4fd693339d90b12b6518",
+    "data/external/ahn4_selection/Nature2000_NL_RDnew.sbn": "6b2c0f8208790e2fcaa7ba82ba2a219445f6ca8d73d9269447d7cd4e3c56ef99",
+    "data/external/ahn4_selection/Nature2000_NL_RDnew.sbx": "29d2c8f924d99a78cc7af544c87bf30c88699c2cadc868c55d65d9f183f91c5e",
+    "data/external/ahn4_selection/Nature2000_NL_RDnew.shp": "3986f9f2112feed55cb78c37cdc4322bca0a860c9863386f35a5ebc29c7e2a5b",
+    "data/external/ahn4_selection/Nature2000_NL_RDnew.shx": "54b175538fd4e9ca27bae8c230156591d717f8cc920d69216b5c849c5a904c2b",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_3800_uly_3240.tif": "033152d6f6a4888ee4f820823dddb7f478e918fb1427f0bfabeeca61732a1d6b",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_3900_uly_3140.tif": "481a77f88a33338f3567171f084edc89c4c17c9867674ead517ca259a7a16765",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_3900_uly_3240.tif": "450f88b415e43d42af1bd4add8019353ee61768311ca4d419ed1629618ce0ef7",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_3900_uly_3340.tif": "3e711c6b855524eb957868c2dd0e265b45151c1eb9b8726dd646607caf1300cb",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_3900_uly_3440.tif": "cc6354ad6c186c3c4c93a029018a2014298d580f7d1f187b803a04869f8222c6",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_4000_uly_3140.tif": "6ec6e8001703624395b363c349fd6224ffafeb33b2ce9c5bff405975099ae675",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_4000_uly_3240.tif": "eebe35c82b738bf69f9c22a8525b870b9d312580a48d12827b252f31e5ae6ec5",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_4000_uly_3340.tif": "cd59c8e9636fac824f0ab8f7dc7316728235e63fd455565eb52f36a67c25dcbb",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_4000_uly_3440.tif": "fc084ae2be6e27edb5871effd2784d28ec115b26dca3340b1c77100c4247d1dc",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_4100_uly_3240.tif": "0335192ff8ab636c459c44bc829aa134645e022423b877b3c9f1f9852c0ff1e2",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_4100_uly_3340.tif": "a72e66de9bc8a24e01b85d9bc3f58a0e4f4bffbb7e8aa6b5e375ef512b7b6fb6",
+    "data/external/forestpaths_tree_genus/tiles/spp_pred_ulx_4100_uly_3440.tif": "b44d3b17e72604a4bedddd8bb41a51a0363b88cf5e1941b6615e64a1d5ee4bba",
+    "data/processed/dutch_eligible_units_map.parquet": "05c4f7b437cc07dccd739a6ed22ffda56ad56cae5e55c9dd803d50adcde1adf0",
+    "results/tables/dutch_forest_sites.csv": "9537388155e60762f999ad76fd357d26da3936c66a7a03a65e252a9e50526b13",
+    "results/tables/dutch_pairwise_transfer.csv": "a32852f613be934bffd80c9aabc1d6ca92a76d513fb9990dd3db87858ab02503"
+  },
+  "source_sha256": {
+    "workflows/dutch_composition_transfer/analysis.py": "780cdaa7d0a7787086fbc23ab122036767f0f1595cf7b0d2ed5d8e0628d3801d",
+    "workflows/dutch_composition_transfer/experiment.md": "ca61a86c66ca3f8b3ce1eff8a508f8641c569c25678a9dd6ecae28aa761a8d0f",
+    "workflows/dutch_composition_transfer/parameters.yaml": "7f61e200d3ff5ddf2853808c3af07baf08e96f846041051b482e6cb3374ceb38",
+    "workflows/dutch_composition_transfer/plot_results.py": "cac4f7418465c0b1dcdd15d9ea81fd2cbee9e321ad473122c24125602bbec9b6",
+    "workflows/dutch_composition_transfer/run.py": "f87510a1a4931327f7ba5451f951a4c5238643afb73a6cf7e126fc7eb6a7262e"
+  },
+  "forests": 20,
+  "directed_pairs": 380,
+  "undirected_pairs": 190,
+  "within_group_pairs": 90
+}

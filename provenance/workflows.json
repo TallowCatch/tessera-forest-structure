@@ -73,6 +73,48 @@
       ]
     },
     {
+      "id": "dutch-temporal-transfer",
+      "title": "Dutch AHN3-to-AHN4 temporal transfer",
+      "summary": "Matched-year embedding transfer across LiDAR campaigns and observed-change comparison.",
+      "readme": "workflows/dutch_temporal_transfer/README.md",
+      "parameters": "workflows/dutch_temporal_transfer/parameters.yaml",
+      "inputs": [
+        {"name": "AHN3 and AHN4 metrics", "path": "data/raw/ahn3", "access": "public AHN source; local download required"},
+        {"name": "Dutch site inventory", "path": "results/tables/dutch_forest_sites.csv", "access": "curated output"},
+        {"name": "matched-year Tessera features", "path": "data/processed/dutch_temporal_transfer_tessera_features.parquet", "access": "generated from public Tessera v1 release"}
+      ],
+      "outputs": [
+        "results/tables/dutch_temporal_transfer_summary.csv",
+        "results/tables/dutch_temporal_transfer_fold_metrics.csv",
+        "results/tables/dutch_temporal_transfer_bootstrap.csv",
+        "results/tables/dutch_temporal_transfer_rmse_ratios.csv",
+        "results/tables/dutch_temporal_transfer_sites.csv",
+        "results/figures/main/figS_temporal_transfer.pdf",
+        "results/reports/dutch_temporal_transfer.md"
+      ]
+    },
+    {
+      "id": "dutch-composition-transfer",
+      "title": "Dutch composition and spatial transfer",
+      "summary": "Exploratory test of mapped genus-group difference against pairwise transfer loss.",
+      "readme": "workflows/dutch_composition_transfer/README.md",
+      "parameters": "workflows/dutch_composition_transfer/parameters.yaml",
+      "inputs": [
+        {"name": "Dutch site inventory", "path": "results/tables/dutch_forest_sites.csv", "access": "curated output"},
+        {"name": "pairwise transfer results", "path": "results/tables/dutch_pairwise_transfer.csv", "access": "curated output"},
+        {"name": "mapped genus tiles", "path": "data/external/forestpaths_tree_genus/tiles", "access": "public source; local download required"}
+      ],
+      "outputs": [
+        "results/tables/dutch_forest_composition.csv",
+        "results/tables/dutch_composition_transfer_statistics.csv",
+        "results/tables/dutch_composition_transfer_pairs.csv",
+        "results/tables/dutch_composition_leave_one_out.csv",
+        "results/tables/dutch_composition_support_check.csv",
+        "results/figures/main/fig07_composition_transfer.pdf",
+        "results/reports/dutch_composition_transfer.md"
+      ]
+    },
+    {
       "id": "reference-assisted",
       "title": "Dutch rank transfer and sparse local references",
       "summary": "Relative ordering and local-reference budgets from 0 to 200 units.",

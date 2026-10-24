@@ -1,0 +1,20 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "date_utc": "2026-10-07",
+      "status": "failed",
+      "completed_stage": "composition extraction for both supports, 20 forests",
+      "failed_stage": "reconstructed-support broadleaf-only bootstrap",
+      "error": "Degenerate bootstrap design",
+      "repair": "Record undefined draws and leave the interval undefined if any draw lacks variation; do not discard such draws."
+    },
+    {
+      "attempt": 2,
+      "date_utc": "2026-10-07",
+      "status": "completed",
+      "elapsed_seconds_rounded": 19,
+      "repair": "Undefined bootstrap draws are counted; affected intervals are reported as undefined."
+    }
+  ]
+}

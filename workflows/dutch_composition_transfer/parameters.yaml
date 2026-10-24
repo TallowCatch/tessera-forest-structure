@@ -1,0 +1,35 @@
+analysis:
+  status: exploratory_post_hoc
+  seed: 20261007
+  permutations: 9999
+  bootstrap_replicates: 2000
+  primary_support: forest_boundary
+  sensitivity_support: reconstructed_units
+  expected_sites: 20
+  expected_outcomes: 6
+  maximum_runtime_seconds: 600
+  maximum_raster_block_side: 1024
+inputs:
+  sites: results/tables/dutch_forest_sites.csv
+  transfer: results/tables/dutch_pairwise_transfer.csv
+  boundaries: data/external/ahn4_selection/Nature2000_NL_RDnew.shp
+  boundary_name_field: SITENAME
+  genus_tiles: data/external/forestpaths_tree_genus/tiles
+  reconstructed_units: data/processed/dutch_eligible_units_map.parquet
+outputs:
+  directory: output/composition_transfer
+genus_classes:
+  0: Larix
+  1: Picea
+  2: Pinus
+  3: Fagus
+  4: Quercus
+  5: Other needleleaf
+  6: Other broadleaf
+outcomes:
+  ahn4_p95_height_m: P95 height
+  ahn4_height_sd_m: Height SD
+  ahn4_height_cv: Height CV
+  ahn4_entropy: Return entropy
+  ahn4_pulse_penetration: Pulse penetration
+  ahn4_sigma_z: Sigma-z

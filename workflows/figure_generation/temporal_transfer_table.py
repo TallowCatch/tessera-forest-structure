@@ -40,7 +40,10 @@ CAPTION = (
     "AHN4--AHN3 change. The zero-change baseline uses the AHN3 LiDAR value as "
     "the AHN4 prediction. Ratios below one favour the embedding-derived change "
     "estimate. Confidence intervals are 95\\% spatial-block bootstrap intervals "
-    "across forests; RMSE is reported in each outcome's native units."
+    "across forests; RMSE is reported in each outcome's native units. "
+    "(c) Median bias and rank agreement for the three absolute-value comparisons. "
+    "Bias is predicted minus observed, in each outcome's native units; "
+    "Spearman $r_s$ is calculated among held-out 50~m units."
 )
 
 
@@ -62,6 +65,7 @@ def ratio_text(ratios: pd.DataFrame, outcome: str, comparison: str) -> str:
 def build_tabular(summary: pd.DataFrame, ratios: pd.DataFrame) -> str:
     absolute_rows = []
     change_rows = []
+    diagnostic_rows = []
     for outcome in OUTCOMES:
         absolute_rows.append(
             " & ".join(
@@ -86,6 +90,26 @@ def build_tabular(summary: pd.DataFrame, ratios: pd.DataFrame) -> str:
                     f"{metric(summary, outcome, 'zero_change', 'median_rmse'):.3f}",
                     ratio_text(ratios, outcome, "predicted_change_vs_zero"),
                     f"{metric(summary, outcome, 'predicted_change', 'median_spearman'):.3f}",
+                ]
+            )
+            + r" \\"
+        )
+        diagnostic_rows.append(
+            " & ".join(
+                [
+                    LABELS[outcome],
+                    *[
+                        value
+                        for comparison in (
+                            "same_time_ahn3",
+                            "temporal_transfer_ahn4",
+                            "contemporary_ahn4",
+                        )
+                        for value in (
+                            f"{metric(summary, outcome, comparison, 'median_bias'):.4f}",
+                            f"{metric(summary, outcome, comparison, 'median_spearman'):.3f}",
+                        )
+                    ],
                 ]
             )
             + r" \\"
@@ -115,6 +139,20 @@ Outcome & Predicted-change RMSE & Zero-change RMSE & RMSE ratio (95\% CI) & Spea
 {chr(10).join(change_rows)}
 \bottomrule
 \end{{tabular}}
+
+\vspace{{0.9em}}
+\textbf{{(c) Bias and rank agreement}}\\[0.35em]
+\begin{{tabular}}{{@{{}}lrrrrrr@{{}}}}
+\toprule
+& \multicolumn{{2}}{{c}}{{Same-time AHN3}}
+& \multicolumn{{2}}{{c}}{{Temporal AHN4}}
+& \multicolumn{{2}}{{c}}{{Contemporaneous AHN4}} \\
+\cmidrule(lr){{2-3}} \cmidrule(lr){{4-5}} \cmidrule(lr){{6-7}}
+Outcome & Bias & $r_s$ & Bias & $r_s$ & Bias & $r_s$ \\
+\midrule
+{chr(10).join(diagnostic_rows)}
+\bottomrule
+\end{{tabular}}
 """.strip()
 
 
@@ -134,7 +172,7 @@ def preview_document(tabular: str) -> str:
     return rf"""\documentclass[10pt]{{article}}
 \usepackage{{booktabs}}
 \usepackage{{caption}}
-\usepackage[paperwidth=19cm,paperheight=13.7cm,margin=0.8cm]{{geometry}}
+\usepackage[paperwidth=19cm,paperheight=18.5cm,margin=0.8cm]{{geometry}}
 \pagestyle{{empty}}
 \begin{{document}}
 \noindent

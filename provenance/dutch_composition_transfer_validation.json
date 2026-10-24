@@ -1,0 +1,9 @@
+{
+  "validated_at_utc": "2026-10-07T20:03:32.455926+00:00",
+  "maximum_boundary_area_outside_tiles_m2": 0.0,
+  "supports": 2,
+  "forests_per_support": 20,
+  "dyads_per_support": 190,
+  "statistical_rows_per_support": 12,
+  "render_source_sha256": "cac4f7418465c0b1dcdd15d9ea81fd2cbee9e321ad473122c24125602bbec9b6"
+}

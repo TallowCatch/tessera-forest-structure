@@ -33,6 +33,21 @@ workflow configurations.
   transfer scenarios.
 - `dutch_distance_association.csv`: coefficients from the descriptive
   distance/forest-group diagnostic.
+- `dutch_temporal_transfer_summary.csv`: forest-median absolute-value and
+  change-prediction metrics for AHN3-to-AHN4 transfer and its baselines.
+- `dutch_temporal_transfer_fold_metrics.csv`: corresponding fold-level metrics.
+- `dutch_temporal_transfer_bootstrap.csv`: spatial-block uncertainty intervals.
+- `dutch_temporal_transfer_rmse_ratios.csv`: temporal RMSE relative to
+  contemporaneous AHN4 training and the zero-change baseline.
+- `dutch_temporal_transfer_sites.csv`: retained-site inventory.
+- `dutch_forest_composition.csv`: mapped genus-group fractions by forest.
+- `dutch_composition_transfer_statistics.csv`: association tests for
+  compositional difference and transfer loss.
+- `dutch_composition_transfer_pairs.csv`: pair-level distances and transfer
+  losses used in the association test.
+- `dutch_composition_leave_one_out.csv`: site-deletion sensitivity.
+- `dutch_composition_support_check.csv`: boundary versus reconstructed-unit
+  support sensitivity.
 
 ## Reference assistance and uncertainty
 

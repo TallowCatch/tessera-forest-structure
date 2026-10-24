@@ -1,0 +1,17 @@
+{
+  "created_utc": "2026-09-16T12:15:11.931817+00:00",
+  "design": "AHN3-defined paired-unit temporal transfer to AHN4",
+  "files": {
+    "data/processed/dutch_temporal_transfer_cohort.parquet": "ccea4b1ca8c72b8b0cfca19b10559532cd2c583571df18a1898cf8896c66461c",
+    "data/processed/dutch_temporal_transfer_predictions.parquet": "b9deb69c99ffedd966687e629cca21b48eab1732f0e79396e992c5d9580324a5",
+    "data/processed/dutch_temporal_transfer_tessera_features.parquet": "d75ff8a77417c0a9f6aed4acd2156b70fad6da214694006ea4787b110cd6d557",
+    "data/processed/dutch_temporal_transfer_tessera_rows.parquet": "bc25dc88a9b901f61a47526b025ff15d3555552eeb9f53e0449dd922b5785905",
+    "results/reports/dutch_temporal_transfer.md": "6e1550f449b97eb7f2f0de9958ea5878eb31eb91ec9fcb707ed98c663c632341",
+    "results/tables/dutch_temporal_transfer_bootstrap.csv": "b9d209c79567c9f7a405ab79d1cb699c1daef1c5fe724be92422ffb9d5404bf7",
+    "results/tables/dutch_temporal_transfer_fold_metrics.csv": "8401de4ca786d04da76947b263b257a44fafcaee111712999f3104c7cf759195",
+    "results/tables/dutch_temporal_transfer_sites.csv": "a038f13a8126fdeef94fac21a2c699a4fe83ccd9d8d1d3237cc4997b75400d25",
+    "results/tables/dutch_temporal_transfer_summary.csv": "2942aca9f482e14463cee2f1d5e69f0671e3ca3799da006e9275dbaa048798f8",
+    "workflows/dutch_temporal_transfer/parameters.yaml": "bb18ab4acaef261457562db4abd906e5e9ffb5a00ca0a607a5da24b8b264ae21",
+    "workflows/dutch_temporal_transfer/run.py": "ea0dd7aad0acac5c518b8cff95d669c051adef23d6cd267a54c6d55888949c13"
+  }
+}

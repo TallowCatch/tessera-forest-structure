@@ -11,6 +11,8 @@ analyses without rerunning data-intensive models.
 | Height-adjusted structure | `main/fig04_height_adjustment.pdf` | `cairngorms_performance.csv` |
 | Twenty-forest Dutch transfer | `main/fig05_dutch_transferability.pdf` | `dutch_transfer_fold_metrics.csv` |
 | Rank and local-reference transfer | `main/fig06_dutch_rank_reference.pdf` | `rank_transfer.csv`, `local_reference_curve.csv` |
+| Dutch compositional similarity and transfer | `main/fig07_composition_transfer.pdf` | `dutch_composition_transfer_statistics.csv`, `dutch_composition_transfer_pairs.csv` |
+| AHN3-to-AHN4 temporal transfer | `main/figS_temporal_transfer.pdf` | `dutch_temporal_transfer_summary.csv`, `dutch_temporal_transfer_fold_metrics.csv` |
 | LiDAR reference instability | `main/figS02_reference_stability.pdf` | `lidar_reference_uncertainty.csv` |
 | Direct two-landscape transfer | `diagnostics/cross_landscape_transfer.png` | `cross_landscape_transfer.csv` |
 | Joint two-landscape training | `diagnostics/joint_landscape_model.png` | `joint_landscape_model.csv` |
