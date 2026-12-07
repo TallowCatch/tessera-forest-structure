@@ -1,5 +1,9 @@
 # Figure generation
 
+For the **current manuscript Figures 1–9**, use
+[`manuscript_current/README.md`](manuscript_current/README.md). The scripts and
+tracked figures below are retained for the earlier analysis figure set.
+
 The scripts in this directory build the tracked figures from curated tables and
 local analysis products. Outputs are written to `results/figures/main/` or
 `results/figures/diagnostics/`.

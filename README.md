@@ -67,6 +67,8 @@ See the [repository layout](docs/repository_layout.md),
 and [reproducibility guide](docs/reproducibility.md).
 For the original analysis code, start with the
 [experiment source index](research_history/EXPERIMENT_INDEX.md).
+For the current manuscript's nine main figures, see the
+[figure-generation guide](workflows/figure_generation/manuscript_current/README.md).
 
 ## Full environment and data
 

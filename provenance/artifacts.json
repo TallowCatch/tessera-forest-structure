@@ -231,6 +231,16 @@
       "sha256": "dbe2b4278b12e6ee52275d7d968713d8bfc31f07dca9a6ce8eb5a619be7d72bf"
     },
     {
+      "bytes": 1884,
+      "path": "results/tables/diagnostics/cairngorms_conventional_adjusted_macro.csv",
+      "sha256": "306f1bbaad67d33ba4975667f46574dc495ac607f1907209e3a886c38a0ebf5b"
+    },
+    {
+      "bytes": 9536,
+      "path": "results/tables/diagnostics/cairngorms_conventional_raw_macro.csv",
+      "sha256": "b6a4d9bf344fc9d11ea72de62c2ca43ae423423e6a2a5cf5d5b8a01f57106803"
+    },
+    {
       "bytes": 4542,
       "path": "results/tables/diagnostics/cairngorms_embedding_version_comparison.csv",
       "sha256": "15814d9cd78481fa7c7012c73f3f008c11835621653dd65d44952420c23513e2"
